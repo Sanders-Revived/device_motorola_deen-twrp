@@ -1,0 +1,24 @@
+//
+// Copyright (C) 2022 The Android Open Source Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+aidl_interface {
+    name: "android.hardware.boot",
+    owner: "qti",
+    vendor_available: true,
+    srcs: ["android/hardware/boot/*.aidl"],
+    stability: "vintf",
+    backend: {
+        java: {
+            sdk_version: "module_current",
+        },
+        cpp: {
+            enabled: false,
+        },
+    },
+    versions: [
+        "1",
+        "2",
+    ],
+}
